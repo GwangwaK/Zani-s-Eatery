@@ -1,0 +1,101 @@
+/* Readable, responsive blog page styles */
+
+.blog-image {
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Carousel container for images and Instagram embeds */
+.blog-carousel .ratio,
+.blog-carousel .blog-image {
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.blog-carousel .carousel,
+.blog-carousel .carousel-item {
+  width: 100%;
+}
+
+.blog-content {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #333;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.blog-heading {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: #111;
+  font-family: var(--font-oswald);
+}
+
+.blog-list {
+  margin-top: 0.75rem;
+}
+
+.blog-list li {
+  color: #333;
+}
+
+@media (max-width: 992px) {
+  .blog-content {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .blog-heading {
+    font-size: 1.5rem;
+  }
+  .blog-content {
+    padding: 0 8px;
+  }
+}
+
+/* Testimonials block under Blog */
+.testimonials-section {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  padding: 16px 18px;
+}
+
+.testimonials-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.testimonial {
+  position: relative;
+  margin: 0;
+  color: #222;
+}
+
+.testimonial i.bi-quote {
+  color: #ff6f3d;
+  margin-right: 8px;
+}
+
+.testimonial-text {
+  font-size: 1.05rem;
+}
+
+.testimonial-author {
+  display: block;
+  margin-top: 6px;
+  color: #666;
+}
+
+@media (max-width: 576px) {
+  .testimonials-section {
+    padding: 12px 14px;
+  }
+  .testimonial-text {
+    font-size: 1rem;
+  }
+}

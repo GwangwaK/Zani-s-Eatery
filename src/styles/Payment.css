@@ -1,0 +1,80 @@
+/* Payment page layout and readability */
+
+.payment-card {
+  min-height: 100%;
+}
+
+.payment-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.payment-list li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.payment-list li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 992px) {
+  .cart-summary {
+    position: static; /* disable sticky on small screens */
+    top: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .payment-card,
+  .cart-summary {
+    padding: 16px !important;
+  }
+}
+
+/* Debonairs-like payment method tiles */
+.payment-methods .method-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.method-tile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.method-tile:hover {
+  border-color: #ddd;
+  transform: translateY(-1px);
+}
+
+.method-tile.active {
+  border-color: var(--yellow);
+  background: rgba(255, 204, 0, 0.08);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.method-icon {
+  font-size: 1.25rem;
+}
+
+.method-label {
+  font-weight: 600;
+}
+
+@media (max-width: 576px) {
+  .payment-methods .method-tiles {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,82 @@
+/* Footer styles aligned with app look and feel */
+.app-footer {
+  background: #0e0e0e;
+  color: #ffffff;
+  padding: 60px 0 30px;
+}
+
+.footer-brand-name {
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+}
+
+.footer-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.footer-title {
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.footer-text {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-links,
+.footer-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li,
+.footer-contact li {
+  margin: 6px 0;
+}
+
+.footer-links a,
+.footer-nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-links a:hover,
+.footer-nav-link:hover {
+  color: #f8b400;
+}
+
+.footer-social .social-link {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+.footer-social .social-link:hover {
+  background: #f8b400;
+  color: #000;
+}
+
+.footer-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+  margin: 24px 0;
+}
+
+.footer-copy {
+  color: rgba(255, 255, 255, 0.65);
+}

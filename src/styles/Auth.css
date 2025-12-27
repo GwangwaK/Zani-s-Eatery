@@ -1,0 +1,48 @@
+/* Keep auth cards consistent with existing menu-card style */
+.auth-card {
+  max-width: 680px;
+}
+
+/* Inputs spacing consistency */
+.auth-card .form-label {
+  font-weight: 600;
+}
+
+.auth-card .form-text {
+  margin-top: 4px;
+}
+
+/* Buttons align with site primary style */
+.auth-card .btn.order_now {
+  min-width: 160px;
+}
+
+/* Compact gap between buttons on verify step */
+.auth-card .d-flex.gap-2 > .btn {
+  margin-right: 8px;
+}
+
+/* Segmented toggle styling */
+.auth-card .btn-group .btn {
+  min-width: 110px;
+}
+
+/* Divider style for subtle section separation */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #6c757d;
+}
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #e9ecef;
+}
+.auth-divider:not(:empty)::before {
+  margin-right: .75rem;
+}
+.auth-divider:not(:empty)::after {
+  margin-left: .75rem;
+}

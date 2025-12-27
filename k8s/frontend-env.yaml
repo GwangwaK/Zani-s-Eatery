@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-env
+  namespace: zanis-eatery
+data:
+  env.js: |
+    window.__ENV = {
+      API_BASE_URL: "/api"
+    };

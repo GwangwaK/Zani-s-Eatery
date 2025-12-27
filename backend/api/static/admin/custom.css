@@ -1,0 +1,88 @@
+/* Zani's Eatery Admin Theme — align with frontend accent (#f8b400) */
+:root {
+  --primary: #f8b400;
+  --dark: #0f0f0f;
+  --light: #ffffff;
+}
+
+/* Header */
+#header {
+  background: var(--dark);
+  border-bottom: 3px solid var(--primary);
+}
+#header .branding h1 a { color: var(--primary); }
+#header .user-links a { color: #ddd; }
+
+/* Inline logo styling */
+.admin-logo {
+  height: 28px;
+  width: auto;
+  vertical-align: middle;
+  margin-right: 8px;
+  border-radius: 4px;
+}
+
+/* Breadcrumbs */
+div.breadcrumbs {
+  background: #1a1a1a;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  color: #bbb;
+}
+div.breadcrumbs a { color: var(--primary); }
+
+/* Modules and cards */
+.module, .dashboard .module, .inline-group .module {
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  border-radius: 8px;
+}
+.module h2, .module caption, .inline-group h2 {
+  border-left: 4px solid var(--primary);
+  padding-left: 8px;
+}
+
+/* Buttons */
+a.button,
+.button,
+.submit-row input.default,
+.submit-row input[type="submit"],
+input[type="submit"].default,
+.object-tools a.addlink,
+.object-tools a.historylink,
+.object-tools a.deletelink {
+  background: var(--primary) !important;
+  color: #000 !important;
+  border: none !important;
+  box-shadow: 0 3px 12px rgba(248, 180, 0, 0.35);
+}
+a.button:hover,
+.button:hover,
+.submit-row input.default:hover,
+.submit-row input[type="submit"]:hover {
+  filter: brightness(0.95);
+}
+
+/* Tables and selection */
+table#result_list th, table#result_list td { vertical-align: middle; }
+.actions .button { background: #333 !important; color: #fff !important; }
+.actions select { border-radius: 6px; }
+
+/* Table hover to match accent */
+table#result_list tbody tr:hover {
+  background: rgba(248, 180, 0, 0.08);
+}
+table#result_list tbody tr.selected {
+  background: rgba(248, 180, 0, 0.16);
+}
+
+/* Forms */
+fieldset.module.aligned .form-row { border-bottom: 1px dashed rgba(0,0,0,0.06); }
+fieldset.module.aligned .form-row:last-child { border-bottom: none; }
+input, select, textarea { border-radius: 6px !important; }
+
+/* Login */
+body.login #header { background: var(--dark); }
+body.login #content .submit-row input {
+  background: var(--primary) !important;
+  color: #000 !important;
+}

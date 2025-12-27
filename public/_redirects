@@ -1,0 +1,11 @@
+# Netlify proxy: uncomment and set your public backend URL to make
+# the frontend call your backend via the site origin, so
+# window.__ENV.API_BASE_URL = "/api" works in production.
+#
+# API endpoints
+/api/* https://fluttery-osculatory-margene.ngrok-free.dev/api/:splat 200
+#
+# Media files uploaded via Django admin
+/media/* https://fluttery-osculatory-margene.ngrok-free.dev/media/:splat 200
+
+/*    /index.html   200

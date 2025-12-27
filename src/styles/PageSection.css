@@ -1,0 +1,64 @@
+.page-section {
+  padding: 80px 0;
+  background: #0b0b0b;
+}
+
+.page-section--light {
+  background:
+    radial-gradient(circle at 10% 10%, rgba(255, 204, 0, 0.06), transparent 40%),
+    radial-gradient(circle at 90% 20%, rgba(0, 0, 0, 0.03), transparent 35%),
+    #f9f9f9;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  font-family: var(--font-oswald);
+}
+
+.page-section--light .section-title {
+  color: #222;
+}
+
+.title-divider {
+  width: 100px;
+  height: 3px;
+  background: var(--yellow);
+  margin: 0 auto 1.5rem;
+}
+
+.section-subtitle {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.page-section--light .section-subtitle {
+  color: #444;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+  /* Removed dynamic padding; revert to original fixed spacing */
+}
+
+/* Utility: simple list with clean separators for details/notes */
+.simple-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.simple-list li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+.simple-list li:last-child {
+  border-bottom: none;
+}

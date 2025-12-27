@@ -1,0 +1,322 @@
+/* Home Hero CSS */
+
+.hero_section {
+  position: relative;
+  background-color: var(--white);
+  background-size: cover;
+  background-attachment: fixed;
+  padding-top: 170px;
+  padding-bottom: 90px;
+}
+
+.hero_section .price_badge {
+  /* Use a styled circular badge instead of an external image to avoid missing asset errors */
+  background: radial-gradient(circle at 30% 30%, #f8b400, #e6a200);
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 3;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  pointer-events: none;
+}
+
+.hero_section .tagged_image {
+  position: relative;
+  z-index: 5;
+  /* Ensure it can contain absolutely positioned children */
+}
+
+/* Ensure badge text is visible and centered */
+.hero_section .badge_text {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff; /* White font color */
+  font-weight: bold;
+  font-size: 2rem;
+  text-shadow: 0 2px 8px rgb(255, 255, 255); /* Optional: improves readability on dark badge */
+  line-height: 1.1;
+}
+
+.rounded-image {
+  border-radius: 10px; /* Slightly rounded corners */
+}
+
+.resized-image {
+  width: 70%; /* Adjust the percentage to control the size */
+  max-width: 300px; /* Optional: Set a maximum width */
+  height: auto; /* Maintain aspect ratio */
+}
+
+.hero_section .badge_text {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.hero_section .badge_text .h4_xs {
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.hero_section .badge_text .h3_lg {
+  font-size: 2.875rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.hero_section .hero_text h1 {
+  font-family: var(--font-lilita);
+  font-size: 7rem;
+  line-height: 1;
+  margin-bottom: 20px;
+  letter-spacing: 3px;
+}
+
+.hero_section .hero_text h2 {
+  font-family: var(--font-lilita);
+  font-size: 2.8rem;
+  line-height: 1;
+  margin-bottom: 20px;
+  letter-spacing: 3px;
+}
+
+.hero_section .hero_text p {
+  padding: 0 5%;
+}
+
+/* Media Query */
+
+@media (max-width: 767px) {
+  /* Fix selector to target h1 inside .hero_text within .hero_section */
+  .hero_section .hero_text h1 {
+    font-size: 4rem;
+    letter-spacing: 1px;
+  }
+
+  .hero_section .hero_text h2 {
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+  /* Soften hero spacing on mobile to reduce visual clutter */
+  .hero_section {
+    padding-top: 110px;
+    padding-bottom: 60px;
+  }
+
+  .hero_section .hero_text p {
+    padding: 0; /* remove extra side padding on small screens */
+  }
+}
+
+/* Tablet adjustments */
+@media (max-width: 992px) {
+  .hero_section {
+    padding-top: 130px;
+    padding-bottom: 70px;
+  }
+}
+
+/* Tiny phones */
+@media (max-width: 480px) {
+  .hero_section .hero_text h1 {
+    font-size: 3rem;
+  }
+  .hero_section .hero_text h2 {
+    font-size: 1.6rem;
+  }
+}
+
+/* Home About 2.0 */
+
+.about_section {
+  padding: 80px 0;
+  /* Fallback to a neutral background to avoid missing asset errors */
+  background: linear-gradient(180deg, rgba(0,0,0,0.7), rgba(0,0,0,0.85));
+  background-size: cover;
+  width: 100%;
+  min-height: 0;
+}
+
+.about_wrapper {
+  background: #000;
+  padding: 70px 20px;
+  padding-bottom: 30px;
+}
+
+/* Default styles for the white background div */
+.about-content {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+/* Responsive styles for smaller screens */
+@media (max-width: 768px) {
+  .about-content {
+    padding: 15px; /* Reduce padding for smaller screens */
+    background-color: rgba(255, 255, 255, 0.8); /* Slightly more transparent */
+  }
+}
+
+@media (max-width: 480px) {
+  .about-content {
+    padding: 10px; /* Further reduce padding for very small screens */
+    background-color: rgba(255, 255, 255, 0.7); /* Even more transparent */
+    border-radius: 5px; /* Smaller border radius */
+  }
+}
+
+.about_box h4 {
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: 0.5008px;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+.about_box p {
+  padding: 0 20px;
+}
+
+/* Home Menu 3.0 */
+.menu_section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-color: black;
+}
+.menu_section .card-img-top {
+  transition: all 500ms ease-in-out;
+  
+}
+.menu_section h2 {
+  font-size: 3.5rem;
+  color: var(--light-red);
+}
+.menu_section .para {
+  color: var(--grey);
+  padding: 10px 100px;
+  font-size: 19px;
+}
+.menu_section .item_rating i {
+  color: var(--yellow);
+  padding-right: 5px;
+}
+.menu_section .wishlist i {
+  color: var(--grey);
+  font-size: 20px;
+  cursor: pointer;
+}
+.menu_section .wishlist i:hover {
+  color: var(--light-red);
+}
+.menu_section .card-title {
+  font-family: var(--oswald-font);
+  font-weight: 600;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+.menu_section .card-text {
+  color: var(--grey);
+  font-size: 15px;
+}
+.menu_section .menu_price {
+  background-color: black;
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 4px;
+}
+.menu_section .menu_price h5 {
+  color: var(--yellow);
+  font-size: 1rem;
+}
+.menu_section .add_to_card a {
+  background: transparent;
+  display: inline-block;
+  border-color: black;
+  font-size: 1rem;
+  line-height: 1;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 4px;
+  opacity: 0;
+  transform: translateY(100px);
+  -webkit-transition: all 500ms ease-in-out;
+  -moz-transition: all 500ms ease-in-out;
+  -ms-transition: all 500ms ease-in-out;
+  -o-transition: all 500ms ease-in-out;
+  transition: all 500ms ease-in-out;
+}
+
+.menu_section .card:hover .card-img-top {
+  transform: scale(1.1);
+}
+.menu_section .card:hover .add_to_card a {
+  transform: translateY(0px);
+  opacity: 1;
+}
+.menu_section .ads_box {
+  text-align: right;
+  padding: 80px 35px 50px;
+  border-radius: 6px;
+}
+.menu_section .ads_img1 {
+  background: linear-gradient(135deg, rgba(248,180,0,0.25), rgba(0,0,0,0.6));
+}
+.menu_section .ads_img2 {
+  background: linear-gradient(135deg, rgba(248,180,0,0.25), rgba(0,0,0,0.6));
+}
+.menu_section .ads_box h4 {
+  font-size: 2.25rem;
+  font-weight: 300;
+  color: var(--brown);
+}
+.menu_section .ads_box h5 {
+  font-size: 2.375rem;
+  color: var(--brown);
+}
+.menu_section .ads_box a {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+
+/* Home Promotion 4.0 */
+.promotion_section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  background: var(--light-grey);
+}
+.promotion_section h2 {
+  font-size: 3.25rem;
+  margin-bottom: 25px;
+}
+.promotion_section p {
+  font-size: 1.125rem;
+}
+.promotion_section ul {
+  padding-left: 15px;
+}
+
+/* Home Parallax 5.0 */
+.bg_parallax_scroll {
+  background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.9));
+  background-attachment: fixed;
+  width: 100%;
+  height: 700px;
+}

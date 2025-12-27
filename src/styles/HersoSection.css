@@ -1,0 +1,213 @@
+/* Main Section Styling */
+.hero_section {
+  padding: 80px 0;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(248, 180, 0, 0.08), transparent 40%),
+    radial-gradient(circle at 90% 20%, rgba(0, 0, 0, 0.05), transparent 35%),
+    #f9f9f9;
+}
+
+/* Image Styling */
+.hero-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto; /* Maintain aspect ratio for responsiveness */
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Larger screens can cap height to keep layout tidy */
+@media (min-width: 992px) {
+  .hero-image {
+    max-height: 420px;
+    object-fit: cover;
+  }
+}
+
+/* Price Badge */
+.price_badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #f8b400; /* Yellow background */
+  padding: 8px 15px;
+  border-radius: 6px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.badge_text {
+  text-align: center;
+}
+
+.h4_xs {
+  font-size: 14px;
+  margin-bottom: 0;
+  color: #000; /* Black text */
+  font-weight: 500;
+}
+
+.h3_lg {
+  font-size: 24px;
+  margin-bottom: 0;
+  color: #000; /* Black text */
+  font-weight: 700;
+}
+
+/* Inline price for small screens */
+.hero-price-inline {
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+.hero-price-inline .price-value {
+  font-size: 1.25rem;
+}
+
+/* Text Content */
+.hero_text {
+  padding-left: 30px;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 10px;
+  margin-top: -28px; /* nudge title upward slightly */
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.hero-description {
+  font-size: 16px;
+  color: #333; /* Dark gray (almost black) */
+  line-height: 1.6;
+  margin-bottom: 25px;
+  max-width: 500px;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  text-decoration: none;
+  display: inline-block;
+  border: none;
+}
+
+.order_now {
+  background: var(--yellow);
+  color: #000;
+  box-shadow: 0 8px 16px rgba(248, 180, 0, 0.25);
+}
+
+.order_now:hover {
+  background: #e6a200;
+  transform: translateY(-2px);
+}
+
+.view_menu {
+  background: #000;
+  color: #fff;
+}
+
+.view_menu:hover {
+  background: #333;
+  transform: translateY(-2px);
+}
+
+/* Rating */
+.rating {
+  color: #000; /* Black text */
+}
+
+.rating i {
+  color: #f8b400; /* Yellow stars */
+}
+
+.rating .rating-value {
+  margin-left: 8px;
+  font-weight: 600;
+}
+.rating .reviews-count {
+  margin-left: 6px;
+  color: #555;
+}
+
+/* Testimonial under hero */
+.hero-review {
+  margin-top: 12px;
+  padding-left: 30px;
+  border-left: 3px solid #f8b400;
+  color: #222;
+}
+.hero-review .review-text {
+  display: inline-block;
+  margin-left: 6px;
+}
+.hero-review .review-author {
+  display: block;
+  margin-top: 6px;
+  color: #777;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .hero_text {
+    padding-left: 0;
+    padding-top: 24px;
+    text-align: center;
+  }
+
+  .hero-description {
+    margin: 0 auto 20px;
+  }
+
+  .button-group {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+
+  /* Scale down price badge on tablets/phones */
+  .price_badge {
+    top: 12px;
+    right: 12px;
+  }
+  .h4_xs {
+    font-size: 12px;
+  }
+  .h3_lg {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Further adjustments on tiny phones */
+  .h4_xs {
+    font-size: 11px;
+  }
+  .h3_lg {
+    font-size: 18px;
+  }
+}
